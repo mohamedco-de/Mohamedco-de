@@ -14,10 +14,7 @@
   <a href="https://discord.com/users/1251047404636078112"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=8B6CF6&borderColor=8B6CF6" alt="Discord" /></a>
   <a href="https://wa.me/201000253196"><img src="https://img.shields.io/badge/WHATSAPP-000000?style=for-the-badge&logo=whatsapp&logoColor=8B6CF6&borderColor=8B6CF6" alt="WhatsApp" /></a>
   <a href="mailto:elbanamohmed37@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=8B6CF6&borderColor=8B6CF6" alt="Email" /></a>
-</div>
-
-<div align="center">
-  <a href="https://wavify.cyou"><img src="https://wavify.cyou/icon.png" height="26" alt="Wavify" align="absmiddle" />&nbsp;<b>Wavify</b></a>
+  <a href="https://wavify.cyou"><img src="https://wavify.cyou/icon.png" height="28" alt="Wavify" align="absmiddle" />&nbsp;<b>Wavify</b></a>
 </div>
 
 ---
