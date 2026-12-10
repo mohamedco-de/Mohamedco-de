@@ -1,116 +1,86 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF7A00&height=250&section=header&text=Mohamed%20Elbana&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=000000" width="100%" />
 
-<img src="./banner.svg" alt="Mohamed Dev" width="100%" />
+  <br>
 
-<br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=FF7A00&center=true&vCenter=true&width=800&lines=Android+%26+Web+Developer;Discord+Bot+Developer;Kotlin+%C2%B7+Node.js+%C2%B7+Python" alt="Mohamed Elbana" />
+</div>
 
-`Node.js` | `Python` | `Clean Code`
+<br/>
 
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Mohamedco-de&label=PROFILE%20VIEWS&color=6d4fe0&style=for-the-badge)
-
-<br>
-
-[![Followers](https://img.shields.io/github/followers/Mohamedco-de?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=6d4fe0)](https://github.com/Mohamedco-de?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Mohamedco-de/Mohamedco-de.github.io?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=0891b2)](https://github.com/Mohamedco-de/Mohamedco-de.github.io)
-
+<div align="center">
+  <a href="https://m1.runs-on.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=FF7A00&borderColor=FF7A00" alt="Portfolio" /></a>
+  <a href="https://github.com/mohamedco-de"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FF7A00&borderColor=FF7A00" alt="GitHub" /></a>
+  <a href="https://discord.com/users/1251047404636078112"><img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=FF7A00&borderColor=FF7A00" alt="Discord" /></a>
+  <a href="https://wa.me/201000253196"><img src="https://img.shields.io/badge/WHATSAPP-000000?style=for-the-badge&logo=whatsapp&logoColor=FF7A00&borderColor=FF7A00" alt="WhatsApp" /></a>
+  <a href="mailto:elbanamohmed37@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FF7A00&borderColor=FF7A00" alt="Email" /></a>
 </div>
 
 ---
 
-## About Me | عني
+### About Me
+* **Android & Web Developer** and **Discord Bot Developer** based in Egypt.
+* I build Android apps with **Kotlin** and **Jetpack Compose**, and the bots and websites that go with them.
+* Currently shipping **[Wavify](https://wavify.cyou)** — a music player for Android, Windows and Linux — and **Enzo Bot**, a Discord bot with games, economy and music.
+* **What I focus on:**
+  * **Android Apps:** Kotlin, Jetpack Compose, with Windows and Linux builds shipped alongside.
+  * **Discord Bots:** Node.js services with their own music nodes and image-rendered result cards.
+  * **Web & Servers:** HTML, CSS and JavaScript on Linux with nginx and Cloudflare.
 
-I'm a **Web & Bots Developer** focused on building fast, clean, and modern applications.
+بحوّل الأفكار لتطبيقات وبوتات شغالة فعلاً.
 
-I mainly work with **JavaScript, TypeScript, and Node.js**, while using **Python** for scripting and automation. I care about clean architecture, maintainable code, performance, and building features that keep working reliably as projects grow.
-
-- Currently building and polishing my **portfolio**
-- Always learning, always shipping
-- Experienced with **Discord bots**, **REST APIs** & **web experiences**
-- Interested in **scalable systems**, **automation** & **backend development**
-
-بحوّل الأفكار لمنتجات ذكية وسريعة وشكلها حلو.
-
----
-
-## Tech Stack
+### Tech Stack
 
 <div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=js,ts,python" alt="Languages" />
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs" alt="Backend" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css" alt="Frontend" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
-
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kotlin,jetpackcompose,android&theme=dark" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=nodejs,git,github&theme=dark" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,githubactions&theme=dark" />
+  </a>
 </div>
 
----
+### Featured Work
 
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedco-de&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mohamedco-de&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-
-</div>
-
----
-
-## What I Build
-
-| Area | Focus |
-| :---: | :--- |
-| Discord Bots | Advanced bots, moderation, automation & community systems |
-| Backend | REST APIs, databases, authentication & scalable services |
-| Automation | Scripts, integrations & workflow automation |
-| Web | Modern dashboards, control panels & web applications |
-
----
-
-## Featured Project
-
-<div align="center">
-
-### Mohamed Dev Portfolio
-
-A web project built with clean design, speed, and modern development practices in mind.
-
-**Status:** `Live`
-
-[![Visit My Portfolio](https://img.shields.io/badge/VISIT_MY_PORTFOLIO-6d4fe0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m1.runs-on.dev/)
-
-</div>
-
----
-
-## Connect With Me | تواصل معي
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamedco-de)
-[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1251047404636078112)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MOHMED_DEV)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Wavify</b> &nbsp;<code>LIVE</code><br>
+      Music player for Android, Windows and Linux. Songs from YouTube Music, offline downloads, playlist import from Spotify and Apple Music, Discord activity.
+      <br><br>
+      <a href="https://wavify.cyou"><img src="https://img.shields.io/badge/VISIT-000000?style=flat-square&logo=googlechrome&logoColor=FF7A00" alt="Wavify" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Enzo Control Bot</b> &nbsp;<code>PUBLIC</code><br>
+      Discord control-panel bot: tickets, badges, uploads, image editing, publishing and extra tools.
+      <br><br>
+      <a href="https://github.com/mohamedco-de/enzo-control-bot"><img src="https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=FF7A00" alt="Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Barra Alsalfa</b> &nbsp;<code>IN PROGRESS</code><br>
+      Android party game where everyone gets the same topic except one player.
+    </td>
+    <td width="50%" valign="top">
+      <b>Badge Max</b> &nbsp;<code>PUBLIC</code><br>
+      Tooling for building and shipping Discord activity badges.
+      <br><br>
+      <a href="https://github.com/mohamedco-de/badgemax"><img src="https://img.shields.io/badge/VIEW_REPO-000000?style=flat-square&logo=github&logoColor=FF7A00" alt="Repo" /></a>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-**Thanks for stopping by.**
+<div align="center">
+  <a href="https://m1.runs-on.dev/"><img src="https://img.shields.io/badge/SEE_MY_WORK-000000?style=for-the-badge&logo=googlechrome&logoColor=FF7A00&borderColor=FF7A00" alt="Portfolio" /></a>
+</div>
 
-Feel free to explore my repositories, check out my projects, or reach out.
-
-<img src="./banner.svg" alt="footer" width="100%" height="60" />
-
+<br>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF7A00&height=100&section=footer" width="100%" />
 </div>
