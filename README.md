@@ -33,7 +33,7 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,jetpackcompose,android&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=kotlin,gradle&theme=dark" />
     <br><br>
     <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" />
     <br><br>
