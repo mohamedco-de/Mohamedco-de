@@ -16,6 +16,10 @@
   <a href="mailto:elbanamohmed37@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=8B6CF6&borderColor=8B6CF6" alt="Email" /></a>
 </div>
 
+<div align="center">
+  <a href="https://wavify.cyou"><img src="https://wavify.cyou/icon.png" height="26" alt="Wavify" align="absmiddle" />&nbsp;<b>Wavify</b></a>
+</div>
+
 ---
 
 ### About Me
@@ -43,11 +47,12 @@
   </a>
 </div>
 
-### Featured Work
+### أعمالي · My Works
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://wavify.cyou"><img src="https://wavify.cyou/icon.png" width="56" alt="Wavify" /></a></p>
       <b>Wavify</b> &nbsp;<code>LIVE</code><br>
       Music player for Android, Windows and Linux. Songs from YouTube Music, offline downloads, playlist import from Spotify and Apple Music, Discord activity.
       <br><br>
